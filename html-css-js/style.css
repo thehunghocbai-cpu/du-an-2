@@ -1,0 +1,103 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+/* index */
+.container{
+    /* chieu cao */
+    height: 100px;
+    /* mau nen */
+    /* background-color: pink; */
+    background-image: linear-gradient(to top left , red, yellow,green,pink);
+    /* can chieu ngang */
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+}
+nav{
+    /* chieu ngang */
+    display: flex;
+    /* can chieu ngang */
+    justify-content: flex-end;
+    /* can chieu doc */
+    align-items: center;
+    
+}
+.item{
+     justify-content: space-between;
+    /* bo vien */
+    border: 1px solid black;
+    /* can chieu doc */
+    line-height: 30px;
+    /* chieu ngang */
+    /* width: 100px; */
+    /* can chieu ngang */
+    /* text-align: center; */
+    /* bo khoang cach */
+    margin-left: 30px;
+    text-decoration: none;
+    color: white;
+    /* position: fixed;
+    top: 30px; */
+    /* position: fixed; */
+    
+}
+.item1{
+    /* mau nen */
+    background-color: red;
+}
+.item2{
+    /* mau nen */
+    background-color: green;
+}
+.item3{
+    /* mau nen */
+    background-color: blue;
+}
+.trong{
+    white-space: pre;
+}
+.container1{
+    margin-top: 50px;
+      position: relative;
+}
+.imgma{
+    /* chieu ngang */
+    width: 40%;
+    /* chieu cao */
+    height: 300px;
+    /* can chieu doc */
+    /* object-fit: cover; */
+    float: right;
+    /* margin-top: 30px; */
+    
+  
+}
+.imgma1{
+    float: left;
+}
+.itemmuahang{
+    position: absolute;
+    top: 143px;
+    left: 409px;;
+    background-color: red;
+    color: white;
+    font-size: 20px;
+    padding: 15px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+h2{
+    clear: right; 
+    clear: left;
+}
+.container2{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.best{
+    width: 25%;
+    margin-top: 30px;
+}
